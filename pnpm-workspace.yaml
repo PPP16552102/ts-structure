@@ -1,0 +1,9 @@
+packages:
+  - "packages/*"
+  - "interval/*"
+
+catalog:
+  "@types/node": "^24.0.13"
+  vitest: "^4.0.10"
+  typescript: "^5.9.3"
+  tsx: "^4.20.6"

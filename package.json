@@ -1,0 +1,24 @@
+{
+  "name": "ts-structure",
+  "version": "0.1.0",
+  "main": "index.js",
+  "author": {
+    "name": "Scopter",
+    "url": "https://github.com/PPP16552102"
+  },
+  "keywords": [
+    "algorithm",
+    "typescript",
+    "data structure"
+  ],
+  "license": "MIT",
+  "packageManager": "pnpm@10.14.0",
+  "scripts": {
+    "dev:normal": "pnpm --filter @ts-structure/normal run dev"
+  },
+  "dependencies": {
+    "typescript": "catalog:",
+    "vitest": "catalog:",
+    "@types/node": "catalog:"
+  }
+}
