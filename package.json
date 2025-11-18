@@ -14,9 +14,12 @@
   "license": "MIT",
   "packageManager": "pnpm@10.14.0",
   "scripts": {
+    "prepare": "husky install",
+    "preinstall": "npx only-allow pnpm",
     "dev:normal": "pnpm --filter @ts-structure/normal run dev"
   },
   "dependencies": {
+    "husky": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:",
     "@types/node": "catalog:"

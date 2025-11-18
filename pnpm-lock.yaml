@@ -9,6 +9,9 @@ catalogs:
     '@types/node':
       specifier: ^24.0.13
       version: 24.10.1
+    husky:
+      specifier: ^9.1.7
+      version: 9.1.7
     tsx:
       specifier: ^4.20.6
       version: 4.20.6
@@ -26,12 +29,17 @@ importers:
       '@types/node':
         specifier: 'catalog:'
         version: 24.10.1
+      husky:
+        specifier: 'catalog:'
+        version: 9.1.7
       typescript:
         specifier: 'catalog:'
         version: 5.9.3
       vitest:
         specifier: 'catalog:'
         version: 4.0.10(@types/node@24.10.1)(tsx@4.20.6)
+
+  interval/utils: {}
 
   packages/normal:
     dependencies:
@@ -413,6 +421,11 @@ packages:
 
   get-tsconfig@4.13.0:
     resolution: {integrity: sha512-1VKTZJCwBrvbd+Wn3AOgQP/2Av+TfTCOlE4AcRJE72W1ksZXbAx8PPBR9RzgTeSPzlPMHrbANMH3LbltH73wxQ==}
+
+  husky@9.1.7:
+    resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
+    engines: {node: '>=18'}
+    hasBin: true
 
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
@@ -823,6 +836,8 @@ snapshots:
   get-tsconfig@4.13.0:
     dependencies:
       resolve-pkg-maps: 1.0.0
+
+  husky@9.1.7: {}
 
   magic-string@0.30.21:
     dependencies:
