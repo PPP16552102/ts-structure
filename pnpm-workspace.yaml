@@ -1,11 +1,16 @@
 packages:
   - "packages/*"
-  - "interval/*"
+  - "internal/*"
+  - "internal/configs/lint-configs/*"
 
 catalog:
   "@types/node": "^24.0.13"
+  "@commitlint/cli": ^19.8.1
+  "@commitlint/config-conventional": ^19.8.1
+  commitlint-plugin-function-rules: ^4.0.2
   vitest: "^4.0.10"
   typescript: "^5.9.3"
   tsx: "^4.20.6"
   husky: ^9.1.7
   czg: ^1.11.1
+  cz-git: ^1.11.2

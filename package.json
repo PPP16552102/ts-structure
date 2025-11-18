@@ -2,6 +2,7 @@
   "name": "ts-structure",
   "version": "0.1.0",
   "main": "index.js",
+  "type": "module",
   "author": {
     "name": "Scopter",
     "url": "https://github.com/PPP16552102"
@@ -19,9 +20,12 @@
     "dev:normal": "pnpm --filter @ts-structure/normal run dev"
   },
   "dependencies": {
+    "@ts-structure/commitlint-config": "workspace:*",
     "husky": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:",
-    "@types/node": "catalog:"
+    "@types/node": "catalog:",
+    "@commitlint/cli": "catalog:",
+    "@commitlint/config-conventional": "catalog:"
   }
 }
