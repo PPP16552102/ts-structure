@@ -1,0 +1,27 @@
+{
+  "name": "@ts-structure/commitlint-config",
+  "version": "0.1.0",
+  "author": {
+    "name": "Scopter",
+    "url": "https://github.com/PPP16552102"
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "packageManager": "pnpm@10.14.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "module": "./index.mjs",
+  "exports": {
+    ".": {
+      "default": "./index.mjs"
+    }
+  },
+  "dependencies": {
+    "@commitlint/cli": "catalog:",
+    "@commitlint/config-conventional": "catalog:",
+    "commitlint-plugin-function-rules": "catalog:",
+    "cz-git": "catalog:"
+  }
+}
